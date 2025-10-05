@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Circles Demo - ES5 (No Prototype)</title>
+  <script src="index.js"></script>
+  <style>
+    #canvas {
+      width: 800px;
+      height: 450px;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+  <h2>ES5 (No Prototype)</h2>
+  <div id="canvas"></div>
+  <script>
+    let cLib = new Circles(100);
+    cLib.draw_circles("canvas");
+  </script>
+</body>
+</html>
